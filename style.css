@@ -52,6 +52,7 @@
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  
 }
 .hero-title {
   font-size: 2.5rem;
@@ -66,7 +67,7 @@
 .commonbuttons2 {
   padding: 10px;
   font-size: 18px;
-  font-weight: 600;
+  font-weight: bold;
 }
 /* speakers section */
 .speakers {
@@ -83,6 +84,7 @@
   max-width: 1000px;
   cursor: pointer;
 }
+
 .skills {
   color: blue;
   font-weight: 200px;
@@ -112,9 +114,7 @@
   font-size: 15px;
   color: gray;
 }
-.speaker-content:hover {
-  padding: 10px;
-}
+
 .standard-button {
   color: blue;
   background-color: white;
@@ -299,4 +299,175 @@
     font-family: 'Inter', sans-serif; 
     border-top: 1px solid rgba(255, 255, 255, 0.1); 
     margin-top: 20px;
+}
+/* css */
+.container {
+  display: flex;
+  align-items: center;
+  padding: 40px;
+  border-radius: 20px;
+  max-width: 1000px;
+  margin: 20px auto;
+  font-family: sans-serif;
+} 
+
+.content h1 {
+  font-size: 36px;
+  margin: 10px 0;
+}
+
+.content h1 span {
+  color: #2563eb;
+}
+
+.badge {
+  background: #f0f4ff;
+  color: #2563eb;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.btn {
+  background: #2563eb;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 15px;
+  font-weight: bold;
+  transition: all 0.5s ease;
+
+}
+.btn:hover{
+  background-color: #0a1560;
+}
+
+.content{
+  background-color: #F6FAFD;
+  background-image: url("./assets/aiback.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: right center;
+  padding: 1px 50% 80px 80px;
+  min-height: auto;
+  border-radius: 20px;
+  transition: all 0.5s ease;
+  cursor: pointer;
+}
+/* comment css  */
+
+
+.testimonials{
+    max-width:1200px;
+    margin:80px auto;
+    padding:20px;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.title span{
+    color:#2563eb;
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:2px;
+    text-transform:uppercase;
+}
+
+.title h2{
+    font-size:48px;
+    color:#111827;
+    margin:15px 0;
+}
+
+.title p{
+    max-width:650px;
+    margin:auto;
+    color:#6b7280;
+    line-height:1.8;
+    font-size:18px;
+}
+
+.testimonial-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+
+.card{
+    background:#fff;
+    border-radius:20px;
+    padding:35px;
+    border:1px solid #e5e7eb;
+    box-shadow:0 10px 25px rgba(0,0,0,.06);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 40px rgba(0,0,0,.12);
+}
+
+.quote{
+    font-size:55px;
+    color:#2563eb;
+    line-height:1;
+}
+
+.card p{
+    margin:20px 0;
+    color:#374151;
+    line-height:1.8;
+}
+
+.user{
+    display:flex;
+    align-items:center;
+    margin-top:25px;
+}
+
+.user img{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-right:15px;
+}
+
+.user h3{
+    margin:0;
+    font-size:20px;
+    color:#111827;
+}
+
+.user span{
+    display:block;
+    margin-top:5px;
+    color:#6b7280;
+    font-size:14px;
+}
+
+@media(max-width:992px){
+
+.testimonial-grid{
+    grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+@media(max-width:768px){
+
+.testimonial-grid{
+    grid-template-columns:1fr;
+}
+
+.title h2{
+    font-size:36px;
+}
+
 }
