@@ -94,12 +94,10 @@
   border-radius: 15px;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
   text-align: left;
-  
 }
 .speaker img {
   width: 100%;
   border-radius: 15px;
-  
 }
 
 .speaker h2 {
@@ -118,21 +116,19 @@
   padding: 10px;
 }
 .standard-button {
-  
   color: blue;
   background-color: white;
   border: 2px solid blue;
   padding: 10px 20px;
   font-weight: bold;
   border-radius: 10px;
-
 }
 /* buttons for buying */
 .pro-button {
   padding: 10px 30px;
   font-size: 16px;
 }
-.team-button{
+.team-button {
   color: black;
   background-color: white;
   border: 2px solid black;
@@ -140,7 +136,7 @@
   font-weight: bold;
   border-radius: 10px;
 }
-.register-container{
+.register-container {
   display: flex;
   justify-content: center;
   gap: 30px;
@@ -156,16 +152,15 @@
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
   text-align: left;
   padding: 30px;
-  transform: scale(1.0);
+  transform: scale(1);
   cursor: pointer;
   transition: all 0.7s ease;
 }
 .box:hover {
   transform: scale(1.03);
-  
 }
 /* pro box  */
-.prostyle{
+.prostyle {
   color: white;
   background-color: rgb(15, 5, 31);
   transform: scale(1.08) !important;
@@ -174,27 +169,134 @@
 }
 .prostyle:hover {
   transform: scale(1.17) !important;
-  
 }
-.protext{
+.protext {
   color: white;
 }
-.teamtext{
+.teamtext {
   color: black;
 }
 .service {
   list-style: solid blue;
   padding: 5px 0;
 }
-.box ul li{
+.box ul li {
   color: blue;
 }
 .standardtext {
   color: black;
 }
-.p1{
+.p1 {
   padding-bottom: 10px;
 }
-.box div{
+.box div {
   padding-top: 10px;
+}
+.hr {
+  border: 0;
+  height: 1px;
+  background: linear-gradient(to right, transparent, #3498db, transparent);
+  margin: 30px auto;
+}
+/* footer */
+
+.footer {
+  background-image: url(./assets/footerbackground.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: 50%;
+  color: #ffffff;
+  padding: 50px 0;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+
+.social-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+.social-text{
+  color: white;
+  text-decoration: none;
+  margin-right: 20px;
+}
+
+.hrline {
+  border: 0;
+  height: 1px;
+  background: linear-gradient(to right, transparent, #3498db, transparent);
+  margin: 30px 0;
+}
+
+
+.footer-bottom {
+  display: flex;
+  gap: 40px;
+}
+
+.column h5 {
+  color: #3498db; 
+  margin-bottom: 15px;
+}
+
+.column ul {
+  list-style: none;
+  padding: 0;
+}
+.sub{
+  background-color: #3445db;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  transition: all 0.5s ease;
+  cursor: pointer;
+}
+.sub:hover {
+  background-color: #0a1560;
+}
+.email{
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  width: 250px;
+ }
+ /* footer nav css */
+ .footer-navl {
+  list-style: none;
+  
+ }
+ .footer-navl a{
+  text-decoration: none;
+  color: rgb(210, 225, 235);
+ }
+ .footer-navl li{
+  
+  background-color: rgb(45, 110, 214);
+  border-radius: 10px;
+  padding: 5px 20px;
+  margin: 10px auto;
+  transition: all 0.5s ease;
+ }
+ .footer-navl li:hover{
+  background-color: #0a1560;
+  
+  
+ }
+ .footer-copyright {
+    text-align: left;
+    padding: 25px 0; 
+    color: #ffffff; 
+    font-size: 14px;
+    font-family: 'Inter', sans-serif; 
+    border-top: 1px solid rgba(255, 255, 255, 0.1); 
+    margin-top: 20px;
 }
