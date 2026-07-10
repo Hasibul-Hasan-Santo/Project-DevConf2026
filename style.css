@@ -31,14 +31,16 @@
   transition: all 0.5s ease;
 }
 /* first button size */
-.commonbuttons{
-    padding: 10px;
+.commonbuttons {
+  padding: 10px;
 }
 .commonbutton:hover {
   background-color: #000080;
 }
 .hero-content {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("./assets/banner.jpg");
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url("./assets/banner.jpg");
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
@@ -61,8 +63,57 @@
   margin-bottom: 350px;
 }
 /* 2nd button size */
-.commonbuttons2{
-    padding: 10px;
-    font-size: 18px;
-    font-weight: 600;
+.commonbuttons2 {
+  padding: 10px;
+  font-size: 18px;
+  font-weight: 600;
+}
+/* speakers section */
+.speakers {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+.speakers-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 23px;
+  margin: 50px auto;
+  max-width: 1000px;
+  cursor: pointer;
+}
+.skills {
+  color: blue;
+  font-weight: 200px;
+  font-size: 15px;
+  padding: 5px 16px;
+}
+.speaker {
+  border: 1px solid #ccc;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: left;
+  
+}
+.speaker img {
+  width: 100%;
+  border-radius: 15px;
+  
+}
+
+.speaker h2 {
+  padding: 5px 16px;
+  font-size: 20px;
+}
+/* job title */
+.job {
+  padding-top: 1px;
+  padding-left: 16px;
+  padding-bottom: 15px;
+  font-size: 15px;
+  color: gray;
+}
+.speaker-content:hover {
+  padding: 10px;
 }
