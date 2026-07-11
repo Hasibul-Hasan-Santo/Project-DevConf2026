@@ -134,6 +134,10 @@
   padding: 10px 20px;
   font-weight: bold;
   border-radius: 10px;
+  cursor: pointer;
+}
+.standard-button:hover{
+  background-color: #0a1560;
 }
 /* buttons for buying */
 .pro-button {
@@ -147,6 +151,12 @@
   padding: 10px 20px;
   font-weight: bold;
   border-radius: 10px;
+  cursor: pointer;
+}
+.team-button:hover{
+  color: #3498db;
+  background-color: black;
+
 }
 .register-container {
   display: flex;
