@@ -1,4 +1,4 @@
-* {
+*{
   margin: 0;
   padding: 0;
 }
@@ -20,6 +20,10 @@
 .nav-links li a {
   text-decoration: none;
   color: black;
+  transition: color 0.3s ease;
+}
+.nav-links li a:hover {
+  color: blue;
 }
 .commonbutton {
   background-color: blue;
@@ -76,6 +80,7 @@
   justify-content: center;
   text-align: center;
 }
+
 .speakers-container {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -87,7 +92,7 @@
 
 .skills {
   color: blue;
-  font-weight: 200px;
+  font-weight: 200;
   font-size: 15px;
   padding: 5px 16px;
 }
@@ -96,6 +101,12 @@
   border-radius: 15px;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
   text-align: left;
+  transition:.3s;
+}
+
+.speaker:hover{
+    transform:translateY(-6px);
+    box-shadow:0 15px 30px rgba(0,0,0,.15);
 }
 .speaker img {
   width: 100%;
@@ -468,6 +479,419 @@
 
 .title h2{
     font-size:36px;
+}
+
+}
+/* adding cooldown timer css */
+/* ===========================
+   DEVCONF COUNTDOWN
+=========================== */
+
+.dc-countdown-section{
+
+    background:
+    radial-gradient(circle at top right,#4f8cff 0%,transparent 35%),
+    radial-gradient(circle at bottom left,#8ab8ff 0%,transparent 35%),
+    linear-gradient(135deg,#f8fbff,#edf5ff);
+
+    padding:80px 20px;
+    margin:80px auto;
+
+}
+
+.dc-countdown-wrapper{
+
+    max-width:1200px;
+    margin:auto;
+
+}
+
+.dc-countdown-card{
+
+    background:#fff;
+
+    border-radius:30px;
+
+    padding:60px 40px;
+
+    text-align:center;
+
+    border:1px solid rgba(0,0,0,.05);
+
+    box-shadow:
+    0 20px 50px rgba(37,99,235,.12),
+    0 8px 20px rgba(0,0,0,.05);
+
+}
+
+.dc-icon{
+
+    width:80px;
+    height:80px;
+
+    margin:auto;
+
+    border-radius:22px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(135deg,#edf5ff,#dcecff);
+
+    box-shadow:0 12px 25px rgba(37,99,235,.18);
+
+    margin-bottom:25px;
+
+}
+
+.dc-icon i{
+
+    font-size:34px;
+    color:#2563eb;
+
+}
+
+.dc-title{
+
+    font-size:50px;
+
+    color:#0f172a;
+
+    font-weight:800;
+
+    margin-bottom:50px;
+
+}
+
+.dc-countdown{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+.dc-time-box{
+
+    width:170px;
+
+    height:170px;
+
+    background:#fff;
+
+    border-radius:24px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border:1px solid #eef2ff;
+
+    box-shadow:0 12px 25px rgba(37,99,235,.08);
+
+    transition:.35s;
+
+}
+
+.dc-time-box:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 20px 35px rgba(37,99,235,.18);
+
+}
+
+.dc-time-box h3{
+
+    font-size:62px;
+
+    color:#2563eb;
+
+    font-weight:800;
+
+    margin-bottom:10px;
+
+}
+
+.dc-time-box span{
+
+    font-size:22px;
+
+    color:#64748b;
+
+}
+
+.dc-separator{
+
+    font-size:60px;
+
+    color:#2563eb;
+
+    font-weight:700;
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media (max-width:992px){
+
+.dc-title{
+
+    font-size:40px;
+
+}
+
+.dc-time-box{
+
+    width:150px;
+    height:150px;
+
+}
+
+.dc-time-box h3{
+
+    font-size:52px;
+
+}
+
+}
+
+@media (max-width:768px){
+
+.dc-separator{
+
+    display:none;
+
+}
+
+.dc-countdown{
+
+    gap:15px;
+
+}
+
+.dc-title{
+
+    font-size:34px;
+
+}
+
+.dc-time-box{
+
+    width:140px;
+    height:140px;
+
+}
+
+}
+
+@media (max-width:480px){
+
+.dc-countdown{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:18px;
+
+}
+
+.dc-time-box{
+
+    width:100%;
+
+    height:130px;
+
+}
+
+.dc-title{
+
+    font-size:28px;
+
+}
+
+.dc-time-box h3{
+
+    font-size:44px;
+
+}
+
+.dc-time-box span{
+
+    font-size:17px;
+
+}
+
+.dc-icon{
+
+    width:65px;
+    height:65px;
+
+}
+
+.dc-icon i{
+
+    font-size:28px;
+
+}
+
+.dc-countdown-card{
+
+    padding:35px 20px;
+
+}
+
+}
+/* ===========================
+   EVENT STATISTICS
+=========================== */
+
+.es-section{
+
+    padding:80px 20px;
+
+    background:#ffffff;
+
+}
+
+.es-container{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+}
+
+.es-card{
+
+    background:#fff;
+
+    border-radius:22px;
+
+    padding:35px 25px;
+
+    text-align:center;
+
+    border:1px solid #edf2ff;
+
+    box-shadow:0 10px 30px rgba(37,99,235,.08);
+
+    transition:.35s;
+
+}
+
+.es-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 20px 40px rgba(37,99,235,.18);
+
+}
+
+.es-icon{
+
+    width:70px;
+
+    height:70px;
+
+    margin:auto;
+
+    margin-bottom:22px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#eef4ff;
+
+}
+
+.es-icon i{
+
+    font-size:30px;
+
+    color:#2563eb;
+
+}
+
+.es-card h2{
+
+    font-size:48px;
+
+    color:#2563eb;
+
+    font-weight:800;
+
+    margin-bottom:10px;
+
+}
+
+.es-card p{
+
+    font-size:20px;
+
+    color:#475569;
+
+    font-weight:600;
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:992px){
+
+.es-container{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:576px){
+
+.es-container{
+
+    grid-template-columns:1fr;
+
+}
+
+.es-card h2{
+
+    font-size:40px;
+
+}
+
+.es-card p{
+
+    font-size:18px;
+
 }
 
 }
