@@ -5,9 +5,13 @@ DevConf2026 is designed to showcase speakers, conference packages, countdown, te
 
 ---
 
-## 🌐 Live Preview
+## 🌐 Live Demo
 
-🔗 **Live Website:** Coming Soon
+🚀 **Live Website:**
+(https://hasibul-hasan-santo.github.io/Project-DevConf2026/)
+
+📦 **GitHub Repository:**
+(https://github.com/Hasibul-Hasan-Santo/Project-DevConf2026)
 
 ---
 
